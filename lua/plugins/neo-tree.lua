@@ -9,7 +9,7 @@ return {
       filtered_items = {
         visible = true,
         hide_dotfiles = false,
-        hide_gitginore = false,
+        hide_gitignored = false,
         hide_hidden = false,
         hide_ignored = false,
         never_show = {},
