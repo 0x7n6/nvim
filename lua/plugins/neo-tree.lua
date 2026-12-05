@@ -5,5 +5,16 @@ return {
       position = "left",
       width = 25,
     },
+    filesystem = {
+      filtered_items = {
+        visible = true,
+        hide_dotfiles = false,
+        hide_gitginore = false,
+        hide_hidden = false,
+        hide_ignored = false,
+        never_show = {},
+        never_show_by_pattern = {},
+      },
+    },
   },
 }
